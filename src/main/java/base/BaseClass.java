@@ -18,8 +18,8 @@ public class BaseClass {
         driver.get("https://www.saucedemo.com/");
     }
 
-//    @AfterMethod
-//    public void tearDown(){
-//        driver.quit();
-//    }
+   @AfterMethod
+   public void tearDown(){
+     driver.quit();
+   }
 }
